@@ -272,6 +272,84 @@ export const TOOLS_CONTENT = {
       href: 'https://poolbay.io/crypto/5874/salvium',
     },
   ],
+  // Community-built tools and utilities — these are operated by third
+  // parties on independent domains (not salvium.io). Initial set sourced
+  // from a community contribution; verify any new entries point at
+  // reputable, currently-live endpoints before adding.
+  community: [
+    {
+      name: 'Salvium Explorer',
+      desc: 'Real-time blockchain explorer for blocks, transactions, and network statistics.',
+      cta: 'Open Explorer',
+      href: 'https://explorer.salvium.tools',
+    },
+    {
+      name: 'Salvium Vault',
+      desc: 'Browser-based wallet to send, receive, and stake SAL without installing anything.',
+      cta: 'Launch Vault',
+      href: 'https://vault.salvium.tools',
+    },
+    {
+      name: 'Salvium Pool',
+      desc: 'Community mining pool with automatic profit switching and direct SAL payouts.',
+      cta: 'Visit Pool',
+      href: 'https://pool.salvium.tools',
+    },
+    {
+      name: 'SalBazaar',
+      desc: 'Peer-to-peer marketplace using Salvium with built-in payment verification.',
+      cta: 'Open Marketplace',
+      href: 'https://salbazaar.io',
+    },
+    {
+      name: 'NFTObscura',
+      desc: 'NFT creation studio on Salvium with privacy-focused tokens and encrypted storage.',
+      cta: 'Open Studio',
+      href: 'https://nftobscura.com',
+    },
+    {
+      name: 'P2Pool-Salvium',
+      desc: 'Decentralised peer-to-peer mining pool for Salvium using the RandomX algorithm.',
+      cta: 'Visit P2Pool',
+      href: 'https://www.whiskymine.io/p2pool-salvium/',
+    },
+    {
+      name: 'Dockerized Daemon',
+      desc: 'Run a salviumd node in a Docker container for easy node operation.',
+      cta: 'View Setup',
+      href: 'https://www.whiskymine.io/salvium-node.html',
+    },
+    {
+      name: 'SalPay',
+      desc: 'Generate Salvium payment requests for merchants and peer-to-peer transactions.',
+      cta: 'Open SalPay',
+      href: 'https://www.whiskymine.io/salpay.html',
+    },
+    {
+      name: 'Treasury Viewer',
+      desc: 'Public Salvium treasury activity viewer.',
+      cta: 'View Treasury',
+      href: 'https://www.whiskymine.io/treasury-chest.html',
+    },
+    {
+      name: 'TX Proof Verifier',
+      desc: 'Verify transaction proofs on the Salvium blockchain.',
+      cta: 'Verify TX',
+      href: 'https://www.whiskymine.io/txproof.html',
+    },
+    {
+      name: 'Network Map',
+      desc: 'Live world map of Salvium node locations.',
+      cta: 'View Map',
+      href: 'https://www.whiskymine.io/nodemap.html',
+    },
+    {
+      name: 'SALexicon',
+      desc: 'Glossary of Salvium-specific terms and concepts.',
+      cta: 'Open Glossary',
+      href: 'https://www.whiskymine.io/salexicon.html',
+    },
+  ],
 }
 
 export const EXCHANGES_CONTENT = [
