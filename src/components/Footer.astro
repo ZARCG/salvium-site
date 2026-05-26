@@ -22,6 +22,7 @@ const NAV_GROUPS = [
       { label: 'Roadmap',   href: '/#roadmap' },
       { label: 'Papers',    href: '/papers' },
       { label: 'FAQ',       href: '/faq' },
+      { label: 'Brand',     href: 'https://github.com/salvium/brand-assets', external: true },
     ],
   },
   {
@@ -65,7 +66,11 @@ const NAV_GROUPS = [
           <ul class="space-y-2 text-sm">
             {group.links.map((link) => (
               <li>
-                <a href={href(link.href)} class="text-[color:var(--color-text-muted)] hover:text-white transition-colors">
+                <a
+                  href={href(link.href)}
+                  class="text-[color:var(--color-text-muted)] hover:text-white transition-colors"
+                  {...(link.external ? { target: '_blank', rel: 'noopener noreferrer' } : {})}
+                >
                   {link.label}
                 </a>
               </li>
