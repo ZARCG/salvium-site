@@ -265,12 +265,6 @@ export const TOOLS_CONTENT = {
       cta: 'Profitability',
       href: 'https://whattomine.com/coins/427-sal-randomx',
     },
-    {
-      name: 'PoolBay',
-      desc: 'Monitor network hashrate and difficulty levels.',
-      cta: 'Network Stats',
-      href: 'https://poolbay.io/crypto/5874/salvium',
-    },
   ],
   // Community-built tools and utilities — these are operated by third
   // parties on independent domains (not salvium.io). Initial set sourced
@@ -332,10 +326,10 @@ export const TOOLS_CONTENT = {
       href: 'https://www.whiskymine.io/treasury-chest.html',
     },
     {
-      name: 'TX Proof Verifier',
-      desc: 'Verify transaction proofs on the Salvium blockchain.',
-      cta: 'Verify TX',
-      href: 'https://www.whiskymine.io/txproof.html',
+      name: 'SupplyView',
+      desc: 'Coin supply and emission over time.',
+      cta: 'View Supply',
+      href: 'https://www.whiskymine.io/supplyview.html',
     },
     {
       name: 'Network Map',
